@@ -24,3 +24,6 @@ my-react/.env.production.local
 my-react/npm-debug.log*
 my-react/yarn-debug.log*
 my-react/yarn-error.log*
+
+helloworld/db.sqlite3
+helloworld/helloworld/__pycache__/*
